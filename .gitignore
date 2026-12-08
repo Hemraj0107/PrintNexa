@@ -1,0 +1,32 @@
+# Node.js dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Database files
+backend/database/*.db
+backend/database/*.sqlite
+backend/database/*.sqlite3
+
+# Customer uploaded documents and photos
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Python virtual environment
+print-agent/.venv/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/

@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Shop admin — printNexa</title><link rel="stylesheet" href="/css/styles.css"></head>
+<body><header class="topbar"><a class="brand" href="/">print<span>Nexa</span></a><span>Shop dashboard</span></header>
+<main class="admin-shell">
+<section id="loginPanel" class="login-card"><div class="eyebrow">SHOP OWNER</div><h1>Welcome back.</h1><p class="muted">Sign in to manage print orders.</p>
+<form id="loginForm"><label>Username<input name="username" value="admin" required></label><label>Password<input name="password" type="password" required></label><button class="button primary full">Sign in</button><div id="loginMessage" class="message"></div></form><small class="muted">Demo credentials are configured in your backend .env file.</small></section>
+<section id="dashboard" hidden><div class="dashboard-head"><div><div class="eyebrow">OVERVIEW</div><h1>Print orders</h1></div><button id="logoutBtn" class="button secondary">Sign out</button></div>
+<div class="stats"><article><span>Total orders</span><strong id="totalOrders">0</strong></article><article><span>Queued</span><strong id="pendingOrders">0</strong></article><article><span>Completed</span><strong id="completedOrders">0</strong></article><article><span>Demo revenue</span><strong id="revenue">₹0</strong></article></div>
+<section class="shop-qr-card" id="shopQrCard">
+  <img id="shopQrImage" class="shop-qr-image" alt="Shop QR code" src="">
+  <div class="shop-qr-copy"><div class="eyebrow">CUSTOMER ACCESS</div><h2>Your shop QR code</h2>
+    <p>Print this code and place it at the counter. Customers can scan it to open the printNexa upload page.</p>
+    <code id="shopQrUrl" class="shop-qr-url">Generating shop link…</code>
+    <div class="qr-actions"><button type="button" id="downloadQrBtn" class="button secondary">Download QR</button><button type="button" id="printQrBtn" class="button primary">Print QR poster</button></div>
+    <p id="qrNotice" class="muted">The QR destination uses PUBLIC_BASE_URL from your .env when configured.</p>
+  </div>
+</section>
+<div class="qr-poster" id="qrPoster"><h1>printNexa</h1><h2>Scan. Upload. Pay. Print.</h2><img id="posterQrImage" alt="Scan to upload your document"><p>Scan this QR code to upload your PDF and place a print order.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Order</th><th>Customer</th><th>Document</th><th>Options</th><th>Total</th><th>Status</th><th>Actions</th></tr></thead><tbody id="ordersBody"></tbody></table></div>
+<p class="demo-note">All amounts are demonstration estimates. No real payments have been collected.</p></section>
+</main><script src="/js/admin.js"></script></body></html>
